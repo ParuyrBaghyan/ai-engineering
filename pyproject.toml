@@ -1,0 +1,24 @@
+[project]
+name = "ai-engineering"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "baghyanparuyr", email = "baghyanparuyr@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-anthropic>=1.9.3",
+    "langchain-core>=1.9.7",
+    "langchain-openai>=1.8.11",
+    "langgraph>=1.3.6",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+ai-engineering = "ai_engineering:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
