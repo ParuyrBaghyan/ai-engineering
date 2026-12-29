@@ -111,4 +111,5 @@ if __name__ == "__main__":
     # demo_batch_execution()
     # demo_streaming()
     # demo_schema_inspection()
-    exercise_first_chain()
+    # exercise_first_chain()
+    pass
