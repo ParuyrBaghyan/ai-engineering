@@ -24,7 +24,7 @@ def demo_init_chat_model():
     )
 
     response = chat_model.invoke("What is the capital of France? ")
-    print(response.content())
+    print(response.content)
 
 
 def demo_model_comparision():
@@ -77,7 +77,25 @@ def demo_message():
     print(f"Follow-up response form the assistant:{response.content}")
 
 
+def exercise_multi_model():
+    models = [
+        ChatOpenAI(model="gpt-4o-mini", temperature=0.7),
+        ChatOpenAI(model="gpt-4o", temperature=0.7)
+    ]
+    message = HumanMessage(content="What is AI?")
+
+    resp_dict = {}
+
+    for model in models:
+        response = model.invoke([message])
+        resp_dict[model.model_name] = response.content
+
+    return resp_dict
+
+
 if __name__ == "__main__":
     # demo_init_chat_model()
     # demo_model_comparision()
-    demo_message()
+    # demo_message()
+    print(exercise_multi_model())
+    # pass
