@@ -97,5 +97,5 @@ if __name__ == "__main__":
     # demo_init_chat_model()
     # demo_model_comparision()
     # demo_message()
-    print(exercise_multi_model())
-    # pass
+    # print(exercise_multi_model())
+    pass
